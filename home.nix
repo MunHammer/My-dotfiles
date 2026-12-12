@@ -35,6 +35,7 @@
     "btop/btop.conf".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/btop.conf;
     "starship.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/starship.toml;
     "zellij/config.kdl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/zellij.kdl;
+    "mpv/mpv.conf".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/mpv.conf;
     # fish
     "fish/config.fish".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/fish/config.fish;
     "fish/fish_plugins".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/fish/fish_plugins;
