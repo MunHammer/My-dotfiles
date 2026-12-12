@@ -53,6 +53,8 @@ input {
 }
 output "eDP-1" {
     position x=0 y=0
+    mode "1920x1200@120.000"
+    scale 1.0
 }
 output "HDMI-A-1" {
     position x=960 y=540
@@ -68,18 +70,19 @@ environment {
 // which may be more convenient to use.
 // See the binds section below for more spawn examples.
 
-spawn-at-startup "ironbar"
 spawn-at-startup "xwayland-satellite"
 spawn-at-startup "gentoo-pipewire-launcher"
 spawn-at-startup "/usr/libexec/polkit-mate-authenitcation-agent-1"
-spawn-sh-at-startup "swaybg -m fill -i ~/Pictures/Wallpapers/KongMing-LingXiang.jpg"
-spawn-sh-at-startup "/usr/libexec/xdg-desktop-portal-termfilechooser -r"
+spawn-sh-at-startup "mpvpaper ALL ~/Videos/wallpaper/Rain_World-Death-Rain.mp4 -p"
+spawn-sh-at-startup "/usr/libexec/xdg-desktop-portal-termfilechooser"
 spawn-at-startup "mako"
 spawn-at-startup "nirinit"
 
 // Just some apps I want at startup
 spawn-at-startup "firefox-bin"
 spawn-sh-at-startup "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=com.discordapp.Discord --file-forwarding com.discordapp.Discord @@u %U @@"
+// Spawn bar here
+spawn-at-startup "eww open bar"
 
 hotkey-overlay {
     skip-at-startup

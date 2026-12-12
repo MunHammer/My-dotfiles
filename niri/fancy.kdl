@@ -137,6 +137,11 @@ layout {
 // After enabling or disabling this, you need to restart the apps for this to take effect.
 prefer-no-csd
 
+cursor {
+    xcursor-theme "Bibata"
+    xcursor-size 20
+}
+
 // Blur
 window-rule {
     match app-id="kitty"
