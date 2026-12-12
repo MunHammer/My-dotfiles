@@ -72,6 +72,10 @@
 
 (define-simple-language "python" '("basedpyright" "ruff"))
 
+; GDScript
+(define-simple-server "nc" '("localhost" "6005"))
+(define-simple-language "gdscript" '("nc"))
+
 ; Markdown
 (define-simple-language "markdown" '("marksman" "harper-ls"))
 ; Git commit
