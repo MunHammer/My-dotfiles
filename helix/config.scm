@@ -1,13 +1,13 @@
 (require "helix/configuration.scm")
 (require (prefix-in helix. "helix/commands.scm"))
 
-(helix.theme "base16_transparent")
+(helix.theme "eldritch_transparent")
 
 (scrolloff 10)
 (mouse #f)
 (shell (list "fish" "-c"))
 (continue-comments #f)
-; (gutters (list "diagnostics" "line-numbers" "spacer" "diff"))
+; (gutters (hash 'layout (list "diagnostics" "line-numbers" "spacer" "diff")))
 (line-number "relative")
 (completion-replace #t)
 (popup-border "popup")

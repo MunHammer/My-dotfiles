@@ -9,7 +9,7 @@
     (auto-format #t)
     (indent
       (tab-width 4)
-      (unit " "))
+      (unit "    "))
     (language-servers servers)))
 ;; Harper
 (define-lsp "harper-ls"
@@ -38,17 +38,16 @@
   (diagnostic-severity "info")
   (indent
     (tab-width 4)
-    (unit " "))
+    (unit "    "))
   (language-servers (list "rust-analyzer" "harper-ls")))
 ; Toml
-(define-simple-server "taplo" (list "lsp" "stdio"))
 (define-language "toml"
   (auto-format #t)
   (diagnostic-severity "info")
   (indent
     (tab-width 4)
-    (unit " "))
-  (language-servers (list "taplo" "harper-ls"))
+    (unit "    "))
+  (language-servers (list "tombi" "harper-ls"))
   (formatter
     (command "taplo")
     (args (list "fmt" "-")))
@@ -71,7 +70,7 @@
            #t)))
 (define-simple-server "ruff" '("server"))
 
-(define-simple-language "python" '("basedpyright" "ruff" "harper-ls"))
+(define-simple-language "python" '("basedpyright" "ruff"))
 
 ; Markdown
 (define-simple-language "markdown" '("marksman" "harper-ls"))

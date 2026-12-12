@@ -1,9 +1,12 @@
 # This file is for all of the configuration keys I could not find
+theme = "base16_transparent"
+
 [editor]
 gutters = ["diagnostics", "line-numbers", "spacer", "diff"]
 trim-final-newlines = true
 trim-trailing-whitespace = true
 rounded-corners = true
+
 [editor.breadcrumb]
 enable = true
 
@@ -13,10 +16,10 @@ timeout = 30000
 
 [icons.vcs]
 enable = true
-branch = "⌬"
-
-[icons.fs]
-enable = true
+branch = ""
 
 [icons.kind]
+enable = true
+
+[icons.fs]
 enable = true
