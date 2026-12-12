@@ -43,6 +43,8 @@
     "niri/binds.kdl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/niri/binds.kdl;
     "niri/config.kdl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/niri/config.kdl;
     "niri/fancy.kdl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/niri/fancy.kdl;
+    # umbriel
+    "umbriel/config.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/config.toml;
     # kitty
     "kitty/kitty.conf".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/kitty/kitty.conf;
     "kitty/specifics/bell.conf".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/kitty/specifics/bell.conf;
