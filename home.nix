@@ -22,6 +22,9 @@
     nixfmt
     shfmt
     superhtml
+    bash-language-server
+    fish-lsp
+    codex
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
