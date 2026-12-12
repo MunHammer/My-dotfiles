@@ -1,0 +1,110 @@
+[lockscreen]
+blur_intensity = 1.0
+blurred_desktop = true
+edge_smoothness = 1.0
+fingerprint = false
+grace_period_seconds = 5
+tint_intensity = 0.0
+transition = ["melt"]
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = ["login", "time", "date", "media_player", "system_monitor"]
+
+[lockscreen_widgets.grid]
+cell_size = 24
+major_interval = 4
+visible = true
+
+[lockscreen_widgets.widget.login]
+box_height = 128.0
+box_width = 810.0
+cx = 960.0
+cy = 920.0
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget.login.settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 32.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = false
+show_media = false
+show_media_controls = true
+show_password_reveal = false
+show_session_buttons = true
+show_unlock_hint = false
+show_weather = false
+
+[lockscreen_widgets.widget.time]
+box_height = 128.0
+box_width = 528.0
+cx = 960.0
+cy = 536.0
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.time.settings]
+background = false
+format = "{:%H:%M:%S}"
+
+[lockscreen_widgets.widget.date]
+box_height = 48.0
+box_width = 384.0
+cx = 976.0
+cy = 600.0
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[lockscreen_widgets.widget.date.settings]
+background = false
+format = "%A, the %-e of %B, %Y"
+
+[lockscreen_widgets.widget.media_player]
+box_height = 0.0
+box_width = 0.0
+cx = 144.0
+cy = 1136.0
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "media_player"
+
+[lockscreen_widgets.widget.media_player.settings]
+album_art_background = true
+album_art_blur = 32
+audio_visualizer = true
+hide_when_no_media = true
+layout = "horizontal"
+
+[lockscreen_widgets.widget.system_monitor]
+box_height = 0.0
+box_width = 0.0
+cx = 1824.0
+cy = 1142.3
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "sysmon"
+
+[lockscreen_widgets.widget.system_monitor.settings]
+stat = "cpu_usage"
+stat2 = "cpu_temp"

@@ -1,0 +1,74 @@
+[desktop_widgets]
+schema_version = 2
+widget_order = ["time", "date", "media_player", "system_monitor"]
+
+[desktop_widgets.grid]
+cell_size = 24
+major_interval = 4
+visible = true
+
+[desktop_widgets.widget.time]
+box_height = 128.0
+box_width = 528.0
+cx = 960.0
+cy = 536.0
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[desktop_widgets.widget.time.settings]
+background = false
+format = "{:%H:%M:%S}"
+
+[desktop_widgets.widget.date]
+box_height = 48.0
+box_width = 384.0
+cx = 976.0
+cy = 600.0
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[desktop_widgets.widget.date.settings]
+background = false
+format = "%A, the %-e of %B, %Y"
+
+[desktop_widgets.widget.media_player]
+box_height = 0.0
+box_width = 0.0
+cx = 144.0
+cy = 1136.0
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "media_player"
+
+[desktop_widgets.widget.media_player.settings]
+album_art_background = true
+album_art_blur = 32
+audio_visualizer = true
+hide_when_no_media = true
+layout = "horizontal"
+
+[desktop_widgets.widget.system_monitor]
+box_height = 0.0
+box_width = 0.0
+cx = 1824.0
+cy = 1142.3
+output = "eDP-1"
+placement_height = 1200.0
+placement_width = 1920.0
+rotation = 0.0
+type = "sysmon"
+
+[desktop_widgets.widget.system_monitor.settings]
+stat = "cpu_usage"
+stat2 = "cpu_temp"
+
+[wallpaper]
+enabled = false

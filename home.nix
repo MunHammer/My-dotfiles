@@ -45,6 +45,10 @@
     "niri/fancy.kdl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/niri/fancy.kdl;
     # umbriel
     "umbriel/config.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/config.toml;
+    # noctalia
+    "noctalia/config.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/noctalia/config.toml;
+    "noctalia/desktop.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/noctalia/desktop.toml;
+    "noctalia/lockscreen.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/noctalia/lockscreen.toml;
     # kitty
     "kitty/kitty.conf".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/kitty/kitty.conf;
     "kitty/specifics/bell.conf".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/kitty/specifics/bell.conf;

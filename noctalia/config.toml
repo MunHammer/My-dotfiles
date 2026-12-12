@@ -1,0 +1,86 @@
+[accessibility]
+ui_scale = 0.8
+
+[bar]
+order = ["Top"]
+
+[bar.Top]
+background_opacity = 0.0
+capsule = true
+capsule_opacity = 0.5
+capsule_padding = 8.0
+capsule_thickness = 0.6
+center = ["active_window", "workspaces", "tray"]
+concave_edge_corners = false
+end = ["cpu", "moniter_to_config", "screenshot", "network", "bluetooth", "volume", "brightness", "clock", "battery", "control-center", "session"]
+font_scale = 0.8
+font_weight = 400
+margin_ends = 0
+margin_opposite_edge = 5
+padding = 15
+radius = 80
+scale = 0.9
+start = ["audio_visualizer", "media"]
+thickness = 32
+
+[idle]
+behavior_order = ["lock", "screen-off", "lock-and-suspend"]
+
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 600.0
+
+[idle.behavior.lock-and-suspend]
+action = "lock_and_suspend"
+enabled = true
+timeout = 900.0
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 660.0
+
+[shell]
+corner_radius_scale = 2
+font_family = "Cousine Nerd Font Propo"
+show_close_buttons = false
+telemetry_enabled = true
+umbriel_overview_type_to_launch_enabled = true
+
+[shell.launcher]
+categories = false
+compact = true
+ignore_mouse = true
+layout = "simple"
+
+[shell.panel]
+control_center_placement = "floating"
+launcher_position = "top_right"
+open_near_click_control_center = true
+session_placement = "floating"
+session_position = "center"
+
+[shell.session]
+grid_columns = 2
+
+[shell.shadow]
+direction = "down_right"
+
+[theme]
+builtin = "Tokyo-Night"
+community_palette = "Oxocarbon"
+mode = "dark"
+shell_mode = "dark"
+source = "builtin"
+wallpaper_scheme = "m3-content"
+
+[theme.templates]
+builtin_ids = ["gtk3", "qt"]
+
+[widget.moniter_to_config]
+type = "spacer"
+
+[widget.workspaces]
+hide_when_empty = true
+label_source = "name"
