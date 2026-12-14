@@ -45,6 +45,7 @@
     "niri/fancy.kdl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/niri/fancy.kdl;
     # umbriel
     "umbriel/config.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/config.toml;
+    "umbriel/binds.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/binds.toml;
     # noctalia
     "noctalia/config.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/noctalia/config.toml;
     "noctalia/desktop.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/noctalia/desktop.toml;
