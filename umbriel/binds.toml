@@ -10,31 +10,31 @@
 "Mod+Escape" = { allow_when_inhibited = true, action = "shortcuts-inhibit-toggle" }
 
 # Session
-"Mod+Alt+L" = { action = "spawn:noctalia msg session lock", repeat = false }
+"Mod+Alt+L" = { action = "spawn noctalia msg session lock", repeat = false }
 "Mod+Shift+P" = { action = "dpms-off", repeat = false, allow_when_locked = true }
 "Mod+Shift+E" = "session-quit"
 
 # Applications
-"Mod+T" = { action = "spawn:kitty", repeat = false }
-"Mod+D" = "spawn:noctalia msg panel-toggle launcher"
-"Mod+Shift+Escape" = { action = "spawn:kitty btop", repeat = false }
+"Mod+T" = { action = "spawn kitty", repeat = false }
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Shift+Escape" = { action = "spawn kitty btop", repeat = false }
 
-"Print" = { action = "spawn:noctalia msg screenshot-region", repeat = false }
-"Ctrl+Print" = { action = "spawn:noctalia msg screenshot-fullscreen", repeat = false }
-"Alt+Print" = { action = "spawn:noctalia msg screenshot-window", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Ctrl+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Alt+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
 
 # Volume and stuff
-"XF86AudioRaiseVolume" = { action = "spawn:noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn:noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn:noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioMicMute" = { action = "spawn:noctalia msg mic-mute", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn:noctalia msg media play", allow_when_locked = true, repeat = false }
-"XF86AudioStop" = { action = "spawn:noctalia msg media stop", allow_when_locked = true, repeat = false }
-"XF86AudioPrev" = { action = "spawn:noctalia msg media previous", allow_when_locked = true }
-"XF86AudioNext" = { action = "spawn:noctalia msg media next", allow_when_locked = true }
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media play", allow_when_locked = true, repeat = false }
+"XF86AudioStop" = { action = "spawn noctalia msg media stop", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
 
-"XF86MonBrightnessUp" = { action = "spawn:noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn:noctalia msg brightness-down", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
 # Window/column modification
 "Mod+O" = { action = "overview-toggle", repeat = false }
@@ -44,27 +44,27 @@
 "Mod+V" = { action = "window-toggle-floating", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 
-"Mod+F" = "window-set-primary-extent:0.95"
-"Mod+Ctrl+R" = "window-set-secondary-extent:1"
-"Mod+Minus" = "window-modify-primary-extent:-0.1"
-"Mod+Equal" = "window-modify-primary-extent:0.1"
-"Mod+Shift+Minus" = "window-modify-primary-extent:-0.01"
-"Mod+Shift+Equal" = "window-modify-primary-extent:0.01"
+"Mod+F" = "window-set-primary-extent 0.95"
+"Mod+Ctrl+R" = "window-set-secondary-extent 1"
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent 0.1"
+"Mod+Shift+Minus" = "window-modify-primary-extent -0.01"
+"Mod+Shift+Equal" = "window-modify-primary-extent 0.01"
 "Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
 
-"Mod+Ctrl+1" = "window-move-to-workspace:1"
-"Mod+Ctrl+2" = "window-move-to-workspace:2"
-"Mod+Ctrl+3" = "window-move-to-workspace:3"
-"Mod+Ctrl+4" = "window-move-to-workspace:4"
-"Mod+Ctrl+5" = "window-move-to-workspace:5"
-"Mod+Ctrl+6" = "window-move-to-workspace:6"
-"Mod+Ctrl+7" = "window-move-to-workspace:7"
-"Mod+Ctrl+8" = "window-move-to-workspace:8"
-"Mod+Ctrl+9" = "window-move-to-workspace:9"
+"Mod+Ctrl+1" = "window-move-to-workspace --index 1"
+"Mod+Ctrl+2" = "window-move-to-workspace --index 2"
+"Mod+Ctrl+3" = "window-move-to-workspace --index 3"
+"Mod+Ctrl+4" = "window-move-to-workspace --index 4"
+"Mod+Ctrl+5" = "window-move-to-workspace --index 5"
+"Mod+Ctrl+6" = "window-move-to-workspace --index 6"
+"Mod+Ctrl+7" = "window-move-to-workspace --index 7"
+"Mod+Ctrl+8" = "window-move-to-workspace --index 8"
+"Mod+Ctrl+9" = "window-move-to-workspace --index 9"
 "Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
 
@@ -96,15 +96,15 @@
 "Mod+Ctrl+Home" = "column-move-to-first"
 "Mod+Ctrl+End" = "column-move-to-last"
 
-"Mod+1" = "workspace-switch:1"
-"Mod+2" = "workspace-switch:2"
-"Mod+3" = "workspace-switch:3"
-"Mod+4" = "workspace-switch:4"
-"Mod+5" = "workspace-switch:5"
-"Mod+6" = "workspace-switch:6"
-"Mod+7" = "workspace-switch:7"
-"Mod+8" = "workspace-switch:8"
-"Mod+9" = "workspace-switch:9"
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
 "Mod+Space" = "scratchpad-toggle"
 "Mod+Tab" = "scratchpad-focus-next"
 
