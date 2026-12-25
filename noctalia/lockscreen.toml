@@ -3,21 +3,21 @@ blur_intensity = 1.0
 blurred_desktop = true
 edge_smoothness = 1.0
 fingerprint = false
-grace_period_seconds = 5
+grace_period_seconds = 2
 tint_intensity = 0.0
 transition = ["melt"]
 
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = ["login", "time", "date", "media_player", "system_monitor"]
+widget_order = ["lockscreen-login-box@eDP-1", "time", "date", "media_player", "system_monitor"]
 
 [lockscreen_widgets.grid]
 cell_size = 24
 major_interval = 4
 visible = true
 
-[lockscreen_widgets.widget.login]
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
 box_height = 128.0
 box_width = 810.0
 cx = 960.0
@@ -28,7 +28,7 @@ placement_width = 1920.0
 rotation = 0.0
 type = "login_box"
 
-[lockscreen_widgets.widget.login.settings]
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
 background_color = "surface_container"
 background_opacity = 0.88
 background_radius = 12.0
