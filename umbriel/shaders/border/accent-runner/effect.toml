@@ -1,0 +1,12 @@
+[effects.preset."accent-runner"]
+kind = "border"
+shader = "shader.glsl"
+palette = true
+padding = 256
+speed = 3.0
+animated = true
+
+[effects.preset."accent-runner".light]
+spread = 256
+intensity = 4.0
+threshold = 0

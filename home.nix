@@ -46,6 +46,11 @@
     # umbriel
     "umbriel/config.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/config.toml;
     "umbriel/binds.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/binds.toml;
+    "umbriel/fancy.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/fancy.toml;
+    "umbriel/shaders/community/border/accent-runner/effect.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/shaders/border/accent-runner/effect.toml;
+    "umbriel/shaders/community/border/accent-runner/shader.glsl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/shaders/border/accent-runner/shader.glsl;
+    "umbriel/shaders/community/window/speaker-ripple/effect.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/shaders/window/speaker-ripple/effect.toml;
+    "umbriel/shaders/community/window/speaker-ripple/shader.glsl".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/umbriel/shaders/window/speaker-ripple/shader.glsl;
     # noctalia
     "noctalia/config.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/noctalia/config.toml;
     "noctalia/desktop.toml".source = config.lib.file.mkOutOfStoreSymlink ~/.dotfiles/noctalia/desktop.toml;
