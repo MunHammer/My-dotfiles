@@ -1,6 +1,9 @@
 [accessibility]
 ui_scale = 0.8
 
+[plugins]
+enabled = ["noctalia/bongocat"]
+
 [bar]
 order = ["Top"]
 
@@ -20,7 +23,7 @@ margin_opposite_edge = 5
 padding = 15
 radius = 80
 scale = 0.9
-start = ["audio_visualizer", "media"]
+start = ["audio_visualizer", "media", "cat"]
 thickness = 32
 
 [idle]
@@ -42,6 +45,7 @@ enabled = true
 timeout = 660.0
 
 [shell]
+umbriel_audio_provider_enabled = true
 corner_radius_scale = 2
 font_family = "Cousine Nerd Font Propo"
 show_close_buttons = false
@@ -82,5 +86,18 @@ builtin_ids = ["gtk3", "qt"]
 type = "spacer"
 
 [widget.workspaces]
-hide_when_empty = true
 label_source = "name"
+anchor = true
+hide_when_empty = false
+
+[widget.media]
+artist_first = true
+hide_when_no_media = true
+show_progress = true
+
+[widget.cat]
+audio_spectrum = true
+rave_mode = true
+tappy_mode = true
+type = "noctalia/bongocat:cat"
+use_mpris_filter = true
